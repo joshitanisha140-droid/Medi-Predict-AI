@@ -1,0 +1,301 @@
+{
+  "best_model": "Logistic Regression",
+  "comparison": {
+    "Random Forest": {
+      "accuracy": 0.9427,
+      "f1_weighted": 0.9427,
+      "cv_mean": 0.9443
+    },
+    "Decision Tree": {
+      "accuracy": 0.8667,
+      "f1_weighted": 0.8693,
+      "cv_mean": 0.8544
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9563,
+      "f1_weighted": 0.9565,
+      "cv_mean": 0.9534
+    }
+  },
+  "test_accuracy": 0.9563,
+  "classes": [
+    "Allergic Rhinitis",
+    "COVID-19",
+    "Common Cold",
+    "Dengue",
+    "Diabetes",
+    "Gastroenteritis",
+    "Hypertension",
+    "Influenza (Flu)",
+    "Malaria",
+    "Migraine",
+    "Pneumonia",
+    "Typhoid"
+  ],
+  "confusion_matrix": [
+    [
+      75,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      76,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      75,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      75,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      79,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      77,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      76,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      77,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      76,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      78,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      76,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      78
+    ]
+  ],
+  "per_class": {
+    "Allergic Rhinitis": {
+      "precision": 0.9494,
+      "recall": 0.9375,
+      "f1-score": 0.9434
+    },
+    "COVID-19": {
+      "precision": 0.987,
+      "recall": 0.95,
+      "f1-score": 0.9682
+    },
+    "Common Cold": {
+      "precision": 0.9036,
+      "recall": 0.9375,
+      "f1-score": 0.9202
+    },
+    "Dengue": {
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1-score": 0.9677
+    },
+    "Diabetes": {
+      "precision": 0.9875,
+      "recall": 0.9875,
+      "f1-score": 0.9875
+    },
+    "Gastroenteritis": {
+      "precision": 0.9747,
+      "recall": 0.9625,
+      "f1-score": 0.9686
+    },
+    "Hypertension": {
+      "precision": 0.8941,
+      "recall": 0.95,
+      "f1-score": 0.9212
+    },
+    "Influenza (Flu)": {
+      "precision": 0.939,
+      "recall": 0.9625,
+      "f1-score": 0.9506
+    },
+    "Malaria": {
+      "precision": 0.9744,
+      "recall": 0.95,
+      "f1-score": 0.962
+    },
+    "Migraine": {
+      "precision": 0.975,
+      "recall": 0.975,
+      "f1-score": 0.975
+    },
+    "Pneumonia": {
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1-score": 0.95
+    },
+    "Typhoid": {
+      "precision": 0.9512,
+      "recall": 0.975,
+      "f1-score": 0.963
+    }
+  },
+  "feature_importance": {
+    "high_fever": 0.0658,
+    "cough": 0.0555,
+    "chills": 0.0465,
+    "severe_headache": 0.0446,
+    "itchy_eyes": 0.0441,
+    "runny_nose": 0.0427,
+    "increased_thirst": 0.0423,
+    "body_ache": 0.0389,
+    "fever": 0.0379,
+    "sneezing": 0.0366,
+    "loss_of_smell": 0.0358,
+    "sensitivity_to_light": 0.035,
+    "diarrhea": 0.035,
+    "abdominal_pain": 0.0329,
+    "shortness_of_breath": 0.0312,
+    "vomiting": 0.0304,
+    "headache": 0.0299,
+    "sweating": 0.0298,
+    "frequent_urination": 0.0298,
+    "dry_cough": 0.0297,
+    "sore_throat": 0.0286,
+    "pain_behind_eyes": 0.0274,
+    "nausea": 0.0272,
+    "joint_pain": 0.0255,
+    "loss_of_appetite": 0.0223,
+    "dizziness": 0.0213,
+    "fatigue": 0.02,
+    "chest_pain": 0.0189,
+    "skin_rash": 0.0154,
+    "blurred_vision": 0.0115,
+    "weight_loss": 0.0075
+  },
+  "n_samples": 4800
+}
